@@ -1,0 +1,47 @@
+{
+  "name": "hms-backend",
+  "version": "1.0.0",
+  "description": "Hospital Management System Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "migrate": "node src/migrations/runMigrations.js",
+    "seed": "node src/seeds/seedData.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "keywords": ["hospital", "management", "system", "healthcare"],
+  "author": "HMS Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.1.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.0",
+    "joi": "^17.11.0",
+    "uuid": "^9.0.1",
+    "morgan": "^1.10.0",
+    "nodemailer": "^6.9.7",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.13.0",
+    "xlsx": "^0.18.5",
+    "swagger-ui-express": "^5.0.0",
+    "swagger-jsdoc": "^6.2.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.51.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
